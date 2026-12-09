@@ -1,0 +1,26 @@
+{
+  "name": "certificate-generator",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "postinstall": "node scripts/copy-pdf-worker.mjs"
+  },
+  "dependencies": {
+    "docx": "^8.5.0",
+    "docxtemplater": "^3.55.5",
+    "docxtemplater-image-module-free": "^1.1.1",
+    "jszip": "^3.10.1",
+    "next": "14.2.15",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^4.4.168",
+    "pizzip": "^3.1.7",
+    "pptxgenjs": "^3.12.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "sharp": "^0.33.5",
+    "xlsx": "^0.18.5"
+  }
+}
