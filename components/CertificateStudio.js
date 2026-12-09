@@ -403,6 +403,27 @@ export default function CertificateStudio() {
 
   return (
     <>
+      {/* Header: logo in the top-left corner */}
+      <header
+        style={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'flex-start',
+          gap: '14px',
+          marginBottom: '16px',
+        }}
+      >
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src="/logo.png"
+          alt="South Coast Railway State Bharat Scouts and Guides – Vijayawada District"
+          width={80}
+          height={80}
+          style={{ width: 80, height: 80, objectFit: 'contain', display: 'block' }}
+        />
+        <strong style={{ fontSize: '1.2rem' }}>Certificate Studio</strong>
+      </header>
+
       {/* Step 1: Excel (with photos) */}
       <section className="card">
         <h2><span className="step-badge">1</span>Upload the Excel sheet</h2>
