@@ -403,26 +403,23 @@ export default function CertificateStudio() {
 
   return (
     <>
-      {/* Header: logo in the top-left corner */}
-      <header
+      {/* Logo pinned to the top-left corner of the browser window (outside the page container) */}
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src="/logo.png"
+        alt="South Coast Railway State Bharat Scouts and Guides – Vijayawada District"
+        width={90}
+        height={90}
         style={{
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'flex-start',
-          gap: '14px',
-          marginBottom: '16px',
+          position: 'absolute',
+          top: 16,
+          left: 16,
+          width: 90,
+          height: 90,
+          objectFit: 'contain',
+          zIndex: 50,
         }}
-      >
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src="/logo.png"
-          alt="South Coast Railway State Bharat Scouts and Guides – Vijayawada District"
-          width={80}
-          height={80}
-          style={{ width: 80, height: 80, objectFit: 'contain', display: 'block' }}
-        />
-        <strong style={{ fontSize: '1.2rem' }}>Certificate Studio</strong>
-      </header>
+      />
 
       {/* Step 1: Excel (with photos) */}
       <section className="card">
