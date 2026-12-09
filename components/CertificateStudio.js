@@ -403,24 +403,6 @@ export default function CertificateStudio() {
 
   return (
     <>
-      {/* Logo pinned to the top-left corner of the browser window (outside the page container) */}
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img
-        src="/logo.png"
-        alt="South Coast Railway State Bharat Scouts and Guides – Vijayawada District"
-        width={90}
-        height={90}
-        style={{
-          position: 'fixed',
-          top: 20,
-          left: 24,
-          width: 90,
-          height: 90,
-          objectFit: 'contain',
-          zIndex: 50,
-        }}
-      />
-
       {/* Step 1: Excel (with photos) */}
       <section className="card">
         <h2><span className="step-badge">1</span>Upload the Excel sheet</h2>
