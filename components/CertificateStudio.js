@@ -411,9 +411,9 @@ export default function CertificateStudio() {
         width={90}
         height={90}
         style={{
-          position: 'absolute',
-          top: 16,
-          left: 16,
+          position: 'fixed',
+          top: 20,
+          left: 24,
           width: 90,
           height: 90,
           objectFit: 'contain',
