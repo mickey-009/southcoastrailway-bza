@@ -16,6 +16,62 @@ const IMAGE_TYPES = ['image/png', 'image/jpeg', 'image/webp'];
 
 const yieldToBrowser = () => new Promise((resolve) => setTimeout(resolve, 0));
 
+// Header with the logo beside the title. The logo file must be saved as public/logo.png
+const headerStyles = {
+  wrap: {
+    display: 'flex',
+    alignItems: 'center',
+    flexWrap: 'wrap',
+    gap: '16px',
+    padding: '8px 0 20px',
+  },
+  logo: {
+    width: '80px',
+    height: '80px',
+    objectFit: 'contain',
+    flexShrink: 0,
+  },
+  text: {
+    borderLeft: '4px solid #e03131',
+    paddingLeft: '16px',
+    minWidth: 0,
+    flex: '1 1 260px',
+  },
+  title: {
+    margin: 0,
+    fontSize: '1.6rem',
+    lineHeight: 1.15,
+    fontWeight: 800,
+    color: '#ffffff',
+  },
+  subtitle: {
+    margin: '6px 0 0',
+    fontSize: '0.9rem',
+    color: '#a8a8a8',
+  },
+};
+
+function SiteHeader() {
+  return (
+    <header style={headerStyles.wrap}>
+      <img
+        src="/logo.png"
+        alt="South Coast Railway Bharat Scouts and Guides, Vijayawada District"
+        width={80}
+        height={80}
+        style={headerStyles.logo}
+      />
+      <div style={headerStyles.text}>
+        <h1 style={headerStyles.title}>SOUTH COAST RAILWAY / BZA / CERTIFICATE GENERATOR HUB</h1>
+        <p style={headerStyles.subtitle}>
+          1. Upload your Excel sheet &nbsp;→&nbsp; 2. Upload the template &nbsp;→&nbsp; 3. Place the
+          fields &nbsp;→&nbsp; 4. Download everything as a ZIP
+        </p>
+      </div>
+    </header>
+  );
+}
+
 export default function CertificateStudio() {
   const [excel, setExcel] = useState(null); // { fileName, sheetName, headers, rows, photos }
   const [excelError, setExcelError] = useState('');
@@ -403,6 +459,9 @@ export default function CertificateStudio() {
 
   return (
     <>
+      {/* Header: logo beside the title */}
+      <SiteHeader />
+
       {/* Step 1: Excel (with photos) */}
       <section className="card">
         <h2><span className="step-badge">1</span>Upload the Excel sheet</h2>
