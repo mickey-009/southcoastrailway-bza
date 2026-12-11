@@ -62,7 +62,7 @@ function SiteHeader() {
         style={headerStyles.logo}
       />
       <div style={headerStyles.text}>
-        // <h1 style={headerStyles.title}>SOUTH COAST RAILWAY / BZA / CERTIFICATE GENERATOR HUB</h1>
+         <h1 style={headerStyles.title}>SOUTH COAST RAILWAY / BZA / CERTIFICATE GENERATOR HUB</h1>
         <p style={headerStyles.subtitle}>
           1. Upload your Excel sheet &nbsp;→&nbsp; 2. Upload the template &nbsp;→&nbsp; 3. Place the
           fields &nbsp;→&nbsp; 4. Download everything as a ZIP
