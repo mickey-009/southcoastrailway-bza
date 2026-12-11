@@ -5,10 +5,7 @@ export default function Home() {
     <main className="page">
       <header className="page-header">
         
-        <p>
-          1. Upload your Excel sheet &nbsp;→&nbsp; 2. Upload the template &nbsp;→&nbsp;
-          3. Place the fields &nbsp;→&nbsp; 4. Download everything as a ZIP
-        </p>
+       
       </header>
       <CertificateStudio />
     </main>
